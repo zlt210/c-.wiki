@@ -1,3 +1,5 @@
+
+
 #define _CRT_SECURE_NO_WARNINGS
 #include <stdio.h>
 int main()
@@ -13,5 +15,4 @@ while (a < 100)
 	printf("和为： % d\n", b);
 }
 printf("%d", a);
-return 0;
-}
+return 0;}
